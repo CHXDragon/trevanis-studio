@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility | Trevanis Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="logo.png" alt="Trevanis Studio Logo" class="nav-logo-img"></a>
+        </div>
+        <ul class="nav-links" style="display: flex; flex-direction: row; position: static; background: transparent; border: none;">
+            <li><a href="index.html">← Back to Home</a></li>
+        </ul>
+    </nav>
+
+    <section class="section" style="min-height: 70vh;">
+        <div class="section-label">LEGAL / ACCESSIBILITY</div>
+        <h2>Accessibility</h2>
+        
+        <div class="legal-content">
+            <p>Last updated: December 2026</p>
+            
+            <p>Trevanis Studio is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards.</p>
+            
+            <h3>Measures to Support Accessibility</h3>
+            <p>Trevanis Studio takes the following measures to ensure accessibility of our website:</p>
+            <ul>
+                <li>High-contrast text colors to support visual impairments.</li>
+                <li>Clean, semantic HTML structure to support screen readers.</li>
+                <li>Clear and consistent navigation across all pages.</li>
+            </ul>
+
+            <h3>Feedback</h3>
+            <p>We welcome your feedback on the accessibility of the Trevanis Studio website. Please let us know if you encounter accessibility barriers:</p>
+            <p>Email: trevanisstudio@gmail.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Trevanis Studio. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="accessibility.html">Accessibility</a>
+        </div>
+    </footer>
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
